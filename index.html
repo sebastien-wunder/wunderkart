@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wunder Kart</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div id="speed"><span id="speed-value">0</span><small>km/h</small></div>
+      <div id="drift-tag" hidden>DRIFT</div>
+      <div id="hint">
+        <b>↑</b>/<b>W</b> go · <b>↓</b>/<b>S</b> brake, reverse · <b>←</b> <b>→</b>/<b>A</b> <b>D</b> steer ·
+        <b>Space</b>/<b>Shift</b> drift · <b>R</b> restart · <b>Esc</b> pause · <b>T</b> tuning
+      </div>
+      <div id="pause" hidden>PAUSED<small>Esc to resume</small></div>
+    </div>
+    <div id="debug" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

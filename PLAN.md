@@ -10,25 +10,33 @@ and a short test list. Status: ☐ not started · ◐ in progress · ☑ approve
 
 ---
 
-## Milestone 0 — Foundations (no game code) ◐
+## Milestone 0 — Foundations (no game code) ☑
 
 - ☑ Character art pipeline: shared SVG rig + PNG export (`npm run characters`).
-- ◐ Style test: second style direction (classic cartoon, driver seated in
-  kart) done on a **stand-in** character (`Characters/_style-test/`),
-  because the first session could not read the photos. Still to do on one
-  real photo.
-- ☐ Trait list for every photo → `docs/character-traits.md`.
+- ☑ Style approved on all eight characters, four views each in
+  `Characters/<name>/`. Owner's decisions: every kart is the same light
+  blue with the owner's logo (on the kart only) and the driver's name on
+  the back; casual clothes; no hats or sunglasses; height shows in the
+  sprites. The rig was rebuilt from the
+  description in `CLAUDE.md` because `tools/characters/` and the earlier
+  `_style-test` output were not in the repository.
+- ☑ Trait list for every photo → `docs/character-traits.md`.
 - ☑ `PLAN.md`, `CLAUDE.md`.
 
-**Look at:** `art/characters/_style-test/sheet.png` (four views + kart
-mock-up) and `art/characters/_style-test/traits.png` (same rig with glasses,
-beard, moustache, other skin/hair colours).
+**Look at:** `art/characters/lineup.png` and `lineup-back.png` (everyone
+in their kart, front and back) and
+`art/characters/<name>/sheet.png` (top row: the four views; bottom row: the
+same back views seated in a kart mock-up).
 
 **Done when:** you approve the style on one real character.
 
 ---
 
-## Milestone 1 — Driving feel ☐
+## Milestone 1 — Driving feel ☑
+
+Built; the owner asked to move on to milestone 2 without tuning changes.
+The flat test area and cones were replaced by the circuit. Screenshots:
+`docs/screenshots/m1-*.png`.
 
 Flat test area, placeholder kart, chase camera.
 
@@ -52,11 +60,16 @@ drift entry/exit, camera comfort.
 
 Default controls (physical key positions, so they work on any keyboard
 layout): `↑`/`W` accelerate · `↓`/`S` brake, then reverse · `←` `→`/`A` `D`
-steer · `Space` or `Shift` drift · `R` restart · `Esc` pause.
+steer · `Space` or `Shift` drift · `R` restart · `Esc` pause · `T` tuning
+overlay.
 
 ---
 
-## Milestone 2 — Track ☐
+## Milestone 2 — Track ◐
+
+Built, waiting for the owner's driving test. Lap length 1,125 m; simulated
+laps take 38–40 s. Corners: Long Sweep, The Pinch (hairpin), Lucky Loop,
+the S-section, Home Bend. Screenshots: `docs/screenshots/m2-*.png`.
 
 One closed circuit, working title **"Clover Coast"** (original layout: a
 long start straight, a wide sweeping bend, a tight hairpin, an S-section and
@@ -79,14 +92,14 @@ barriers and off-road feel fair?
 
 ## Milestone 3 — Characters ☐
 
-- Remaining characters drawn in the approved style (four views each), kart
-  colour per character, exported to `Characters/<name>/`.
-- Character select screen: front views, names, kart colour preview,
-  keyboard navigation.
+- ☑ All characters drawn (four views each) and exported to
+  `Characters/<name>/` (done early, approved).
+- Character select screen: front views, names, keyboard navigation.
 - Driver in the kart as a camera-facing sprite: `back` when driving
   straight, `back-left` / `back-right` when steering (with a short hold so
   it doesn't flicker).
-- Kart colour applied to the 3D kart.
+- The 3D kart is the shared light blue with the owner's logo on the nose
+  and the driver's name plate (`plate.png`) on the back.
 
 **Playable:** pick any character and drive the track as them.
 **You test:** likeness and flattery of each character, sprite seating in the

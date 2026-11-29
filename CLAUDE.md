@@ -45,15 +45,30 @@ One consistent style, defined in code so every character shares it:
   thinner inner lines, bright colours with two-tone cel shading lit from
   the top-left, a gloss streak in the hair.
 - `tools/characters/roster/<name>.mjs` — one trait spec per character
-  (skin, eye colour, hair style/colour, glasses, facial hair, clothing
-  colours, kart colour, emblem). New hair styles, accessories or emblems go
-  into `style.mjs` as reusable options, not as one-off drawings.
+  (build, height, skin, eye colour, hair style/colour, facial hair,
+  clothing). New hair styles, necklines or accessories go into `style.mjs`
+  as reusable options, not as one-off drawings.
+- **Every kart is the same light blue (`#049fff`) and carries the owner's
+  logo** (white W on a blue roundel) on the nose. Both are defined once in
+  `style.mjs`; there is no per-character kart colour or emblem. The logo is
+  the owner's own, drawn in code from its shape, never recoloured or
+  redesigned. **The logo appears only on the kart, never on clothing.**
+- **The back of every kart shows the driver's name** on a white plate
+  (`Characters/<name>/plate.png`). Names are drawn with the rig's own
+  stroke alphabet, not a system font, so they look the same everywhere.
+- **Drivers are casually dressed** (tee, V-neck, sweatshirt, hoodie,
+  zip-neck), each in their own colour so they can be told apart from
+  behind. No hats and no sunglasses, even if the photo has them.
+- **Height and build from `notes.txt` show in the sprites**: taller drivers
+  sit higher, shorter ones lower; build changes shoulder width.
 - `npm run characters` writes
   - `art/characters/<name>/{front,back,back-left,back-right}.svg` and a
-    review `sheet.png`,
+    review `sheet.png`, plus `art/characters/lineup.png` and
+    `lineup-back.png` (everyone in their kart, from the front and from
+    behind),
   - `Characters/<name>/{front,back,back-left,back-right}.png`
-    (512×512, transparent).
-- Views: `front` = driver seated in a 2D kart in their kart colour, fist
+    (512×512, transparent) and `plate.png` (384×96 name plate).
+- Views: `front` = driver seated in the blue 2D kart, fist
   in the air (select and results screens); `back` = driver only, for
   driving; `back-left` / `back-right` = steering. In game the back views sit
   in the 3D kart with the lower torso hidden by the seat.

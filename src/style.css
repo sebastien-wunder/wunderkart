@@ -1,0 +1,127 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #8fd3ff;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: #fff;
+}
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+#hud {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  text-shadow: 0 2px 0 #2b1a30, 0 0 6px rgb(43 26 48 / 60%);
+}
+#speed {
+  position: absolute;
+  right: 28px;
+  bottom: 22px;
+  font-size: 64px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+#speed small {
+  font-size: 18px;
+  margin-left: 6px;
+}
+#drift-tag {
+  position: absolute;
+  right: 30px;
+  bottom: 96px;
+  font-size: 22px;
+  font-weight: 800;
+  color: #ffd23f;
+  letter-spacing: 2px;
+}
+#hint {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  font-size: 14px;
+  white-space: nowrap;
+  background: rgb(43 26 48 / 55%);
+  padding: 6px 14px;
+  border-radius: 999px;
+  text-shadow: none;
+  transition: opacity 0.6s;
+}
+#hint.faded {
+  opacity: 0;
+}
+#pause {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font-size: 72px;
+  font-weight: 800;
+  background: rgb(43 26 48 / 45%);
+}
+#pause small {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
+}
+#debug {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  width: 270px;
+  max-height: calc(100vh - 20px);
+  overflow: auto;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  background: rgb(20 14 24 / 82%);
+  border-radius: 10px;
+  font: 12px/1.5 ui-monospace, Consolas, monospace;
+}
+#debug pre {
+  margin: 0 0 8px;
+  font: inherit;
+}
+#debug label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+#debug label.changed {
+  color: #ffd23f;
+}
+#debug input {
+  width: 74px;
+  font: inherit;
+  color: inherit;
+  background: #2f2536;
+  border: 1px solid #5a4a63;
+  border-radius: 4px;
+  padding: 1px 4px;
+}
+#debug button {
+  margin-top: 8px;
+  font: inherit;
+  cursor: pointer;
+}
+#debug textarea {
+  width: 100%;
+  box-sizing: border-box;
+  height: 64px;
+  margin-top: 6px;
+  font: inherit;
+  color: #ffd23f;
+  background: #2f2536;
+  border: 1px solid #5a4a63;
+  border-radius: 4px;
+}
+[hidden] {
+  display: none !important;
+}
