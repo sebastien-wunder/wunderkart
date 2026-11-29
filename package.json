@@ -1,0 +1,12 @@
+{
+  "name": "wunderkart",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "characters": "node tools/characters/export.mjs"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
